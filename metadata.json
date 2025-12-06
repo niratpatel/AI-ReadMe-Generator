@@ -1,0 +1,5 @@
+{
+  "name": "DocuFormat AI",
+  "description": "Intelligently converts raw text, unstructured tables, and diagram descriptions into clean, formatted Markdown with live preview.",
+  "requestFramePermissions": []
+}
